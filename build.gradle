@@ -1,0 +1,24 @@
+/*
+ * Root build.gradle
+ * =================
+ * This is the TOP-LEVEL build file.
+ * Settings here apply to ALL modules in the project.
+ */
+
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        // The Android Gradle Plugin — knows how to build Android apps
+        classpath 'com.android.tools.build:gradle:8.0.2'
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}

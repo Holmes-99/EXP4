@@ -1,0 +1,8 @@
+/*
+ * settings.gradle
+ * ===============
+ * Tells Gradle which modules are part of this project.
+ * ":app" means there is a module in the "app/" folder.
+ */
+rootProject.name = "EXP4"
+include ':app'

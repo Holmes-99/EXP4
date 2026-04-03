@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    AndroidManifest.xml
+    ===================
+    This is the "identity card" of your entire Android app.
+    Every app MUST have this file. Android reads it before launching your app.
+
+    It tells Android:
+      - What is the app's package name (unique ID)
+      - Which Activity to open first (the launcher/main screen)
+      - What permissions the app needs (camera, internet, etc.)
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.exp4">
+
+    <!--
+        <application> tag wraps all your app's components.
+        android:label  = The name shown under the app icon on the home screen.
+        android:theme  = The visual style (colors, fonts) for the whole app.
+    -->
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.DarkActionBar">
+
+        <!--
+            <activity> registers MainActivity with Android.
+            WITHOUT this, Android doesn't know MainActivity exists
+            and will crash when you try to open it.
+
+            android:name=".MainActivity" means:
+              "The class is named MainActivity, inside the package above."
+        -->
+        <activity android:name=".MainActivity">
+
+            <!--
+                This <intent-filter> makes MainActivity the LAUNCHER activity.
+                LAUNCHER = the first screen that opens when the user taps the app icon.
+                Every app needs exactly ONE activity with this filter.
+            -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+    </application>
+
+</manifest>

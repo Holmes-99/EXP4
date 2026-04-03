@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+    activity_main.xml
+    =================
+    This XML file defines the VISUAL LAYOUT of your screen.
+    Think of it as the blueprint/design of what the user sees.
+
+    Android reads this file when setContentView(R.layout.activity_main)
+    is called inside onCreate() in MainActivity.java.
+
+    KEY CONCEPT: XML defines WHAT is on screen.
+                 Java (MainActivity.java) defines WHAT HAPPENS when
+                 the user interacts with it.
+-->
+
+<!--
+    LinearLayout = A container that arranges its children in a LINE.
+    orientation="vertical" means children stack TOP → BOTTOM.
+
+    xmlns:android = The XML "namespace". Required on the root tag.
+                    It tells XML parser that "android:" attributes
+                    come from the Android framework.
+
+    layout_width / layout_height:
+      "match_parent" = stretch to fill the parent (the whole screen here).
+      "wrap_content" = shrink to fit the content inside.
+
+    gravity="center" = center all children horizontally AND vertically.
+    padding = space between the edge of this container and its children.
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <!--
+        TextView = A widget that DISPLAYS text (read-only label).
+
+        android:id="@+id/tvMessage"
+          This gives the widget a unique ID so Java can find it.
+          "@+id/" means "create a new ID called tvMessage".
+          In Java: findViewById(R.id.tvMessage)
+
+        android:text = The initial text shown (we override this in Java).
+        android:textSize = Font size in "sp" (scale-independent pixels,
+                           respects user's font size setting).
+        android:textStyle = "bold" makes text bold.
+        android:gravity = "center" centers the text inside the TextView.
+        android:layout_marginBottom = space below this widget before the next one.
+    -->
+    <TextView
+        android:id="@+id/tvMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hello World!"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="32dp" />
+
+    <!--
+        Button = A clickable widget the user can tap.
+
+        android:id="@+id/btnClick"
+          Again, a unique ID so Java can find this button and
+          attach a click listener to it.
+
+        android:text = The label shown ON the button.
+
+        layout_width="wrap_content" = button is only as wide as its text + padding.
+    -->
+    <Button
+        android:id="@+id/btnClick"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_label"
+        android:textSize="16sp" />
+
+</LinearLayout>

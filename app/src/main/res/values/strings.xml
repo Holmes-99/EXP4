@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    strings.xml
+    ===========
+    Instead of hard-coding text directly in layout XML or Java,
+    Android recommends storing all user-visible strings HERE.
+
+    WHY?
+      1. Easy to translate your app into other languages later.
+      2. Change text in one place; it updates everywhere.
+      3. Android Studio warns you if you hard-code strings.
+
+    Usage in XML:  android:text="@string/app_name"
+    Usage in Java: getString(R.string.app_name)
+-->
+<resources>
+    <string name="app_name">EXP4 - Android Basics</string>
+    <string name="btn_label">Click Me!</string>
+</resources>

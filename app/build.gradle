@@ -1,0 +1,41 @@
+/*
+ * app/build.gradle
+ * ================
+ * This is the build configuration for the "app" module.
+ * Gradle is the build tool Android uses to compile and
+ * package your code into an APK (the file you install).
+ */
+
+plugins {
+    id 'com.android.application'  // This is an Android app (not a library)
+}
+
+android {
+    compileSdk 33   // The Android API version used to COMPILE the code
+
+    defaultConfig {
+        applicationId "com.example.exp4"  // Unique ID for your app on the Play Store
+        minSdk 21         // Minimum Android version this app supports (Android 5.0)
+        targetSdk 33      // The Android version this app is tested/optimized for
+        versionCode 1     // Internal version number (integer, must increase with each release)
+        versionName "1.0" // Human-readable version shown in app stores
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    // AppCompat: Provides AppCompatActivity and backward compatibility
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    // Material Design components (modern UI widgets, themes)
+    implementation 'com.google.android.material:material:1.9.0'
+}
